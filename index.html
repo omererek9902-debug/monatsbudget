@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'">
+  <meta name="theme-color" content="#fbfcfa">
+  <title>Saldo · Mein Monatsbudget</title>
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><div class="wrap top" id="top"></div></header>
+  <main class="wrap" id="main"></main>
+  <footer class="wrap" id="foot"></footer>
+  <dialog id="modal" aria-labelledby="dialogTitle"></dialog>
+  <div role="status" id="toast"></div>
+  <input type="file" id="file" accept=".json,application/json" hidden>
+  <noscript>Bitte aktiviere JavaScript für dein Budget.</noscript>
+  <script src="icons.js"></script>
+  <script src="budget.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
